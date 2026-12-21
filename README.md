@@ -1,8 +1,8 @@
 # Witcher 2 Talent Calculator
 
-**Live site: https://rosumihai.github.io/Witcher-2-Talent-Calculator/**
+**Live site: https://ninjareborn.github.io/Witcher-2-Talent-Calculator/**
 
-An interactive talent calculator for The Witcher 2: Assassins of Kings. Plan Geralt's Training, Swordsmanship, Alchemy and Magic talents, see how many mutagen slots your build unlocks, and share a build by copying the page URL.
+An interactive talent calculator for The Witcher 2: Assassins of Kings. Plan Geralt's Training, Swordsmanship, Alchemy and Magic talents, see how many mutagen slots your build unlocks, and share your build by copying the page URL.
 
 ## Running locally
 
